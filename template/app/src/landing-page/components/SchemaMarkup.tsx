@@ -1,30 +1,23 @@
-// JSON-LD structured data for SEO. Helps search engines and LLMs understand
-// your app so it can appear in rich results and AI answers. Customize the
-// placeholders below to match your product. See https://schema.org for types.
+// Structured data for the VIVANTIA NOVA corporate landing page.
+// The production domain and official legal entity details should be added
+// after they have been confirmed by the company.
 const schema = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "SoftwareApplication",
-      "@id": "https://your-saas-app.com/#software",
-      name: "Your Open SaaS App",
-      description: "Your apps main description and features.",
-      url: "https://your-saas-app.com",
-      applicationCategory: "BusinessApplication",
-      operatingSystem: "Cross-platform",
-      image: "https://your-saas-app.com/public-banner.webp",
-      offers: {
-        "@type": "Offer",
-        price: "0",
-        priceCurrency: "USD",
-      },
+      "@type": "Organization",
+      "@id": "#organization",
+      name: "VIVANTIA NOVA",
+      description:
+        "Corporate organization with divisions covering logistics, medical, construction, and contracts.",
     },
     {
       "@type": "WebSite",
-      "@id": "https://your-saas-app.com/#website",
-      url: "https://your-saas-app.com",
-      name: "Your Open SaaS App",
-      description: "Your apps main description and features.",
+      "@id": "#website",
+      name: "VIVANTIA NOVA",
+      description:
+        "Corporate information and an overview of the VIVANTIA NOVA divisions.",
+      publisher: { "@id": "#organization" },
     },
   ],
 };
