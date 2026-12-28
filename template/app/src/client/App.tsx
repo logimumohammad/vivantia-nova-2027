@@ -30,7 +30,8 @@ export function App() {
   const shouldDisplayAppNavBar = useMemo(() => {
     return (
       location.pathname !== routes.LoginRoute.build() &&
-      location.pathname !== routes.SignupRoute.build()
+      location.pathname !== routes.SignupRoute.build() &&
+      location.pathname !== routes.LandingPageRoute.to
     );
   }, [location]);
 
